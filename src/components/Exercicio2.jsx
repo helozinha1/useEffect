@@ -23,7 +23,7 @@ export function Exercicio2() {
         onChange={(e) => setCupom(e.target.value)}
         className={styles.input}
       />
-      <p>Dica: Tente 'PROMO10'</p>
+      <p>Dica: Tente 'PROMO67'</p>
     </div>
   );
 }
